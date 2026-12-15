@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architect Executor"
+  short_description: "Coordinate sequential Astra and Luna work"
+  default_prompt: "Use $architect-executor to coordinate this task with one Luna executor at a time."
